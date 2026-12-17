@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: multimetricdiagram
-  version: "0.1.0"
+  version: "0.2.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/multimetricdiagram-${{ version }}.tar.gz
-  sha256: 660f02d0a7c85573dc56912229cb64472afcfa85f4765ec154c66173b32dfbe6
+  sha256: 6807d99e67781259fd29f8c51db6acf37f7c655c9d7947e46d4ed3332345133a
 
 build:
   number: 0
